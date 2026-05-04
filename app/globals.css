@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 25% 98%;
+  --foreground: 215 28% 17%;
+  --card: 0 0% 100%;
+  --card-foreground: 215 28% 17%;
+  --primary: 188 78% 28%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 35 72% 88%;
+  --secondary-foreground: 215 28% 17%;
+  --muted: 210 20% 92%;
+  --muted-foreground: 215 14% 43%;
+  --destructive: 3 72% 48%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 214 24% 85%;
+  --input: 214 24% 85%;
+  --ring: 188 78% 28%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
